@@ -14,10 +14,14 @@ Por meio de um questionamento de notas o sistema deverá cadastrar, arquivar, ex
 -Tratamento de entradas inválidas.
 
 ## Estrutura do projeto📌
-IntegracaoLinguagens/
-├── C/
+IntegracaoLinguagens
+
+/├── C/
+
 │   └── sistema_academico.c
+
 ├── CPP/
+
 │   └── sistema_academico.cpp
 
 
